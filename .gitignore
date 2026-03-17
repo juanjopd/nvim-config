@@ -1,0 +1,5 @@
+plugin/
+pack/
+lazy-lock.json
+node_modules/
+.cache/
